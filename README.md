@@ -1,6 +1,6 @@
-# 🏗️ NovaRetail Data Architecture Platform
+# NovaRetail Data Architecture Platform
 
-## 📌 Overview
+## Overview
 
 NovaRetail is a modern data platform project designed to simulate a real-world e-commerce environment.
 
@@ -8,7 +8,7 @@ The goal is to design a scalable data architecture that supports both batch and 
 
 ---
 
-## 🎯 Business Context
+## Business Context
 
 The platform focuses on the **Sales domain**, specifically the product order lifecycle.
 
@@ -20,13 +20,13 @@ The platform focuses on the **Sales domain**, specifically the product order lif
 
 ---
 
-## 🧩 Architecture Overview
+## Architecture Overview
 
 The solution uses a **Lakehouse architecture** to handle data from multiple systems and support both batch and streaming use cases.
 
 ---
 
-## 🧱 Architecture Layers
+## Architecture Layers
 
 - **Bronze Layer**  
   Raw data ingested from source systems  
@@ -39,7 +39,7 @@ The solution uses a **Lakehouse architecture** to handle data from multiple syst
 
 ---
 
-## 🔄 Data Sources
+## Data Sources
 
 - E-commerce Platform (Orders Database)  
 - Payment Gateway (External API)  
@@ -48,7 +48,7 @@ The solution uses a **Lakehouse architecture** to handle data from multiple syst
 
 ---
 
-## ⚙️ Ingestion Strategy
+## Ingestion Strategy
 
 - Batch ingestion for internal systems  
 - API-based ingestion for external services  
@@ -56,13 +56,13 @@ The solution uses a **Lakehouse architecture** to handle data from multiple syst
 
 ---
 
-## 🔁 High-Level Data Flow
+## High-Level Data Flow
 
 All data is ingested into the Bronze layer, transformed in the Silver layer, and served from the Gold layer.
 
 ---
 
-## 🧱 Data Model
+## Data Model
 
 ### Fact Table:
 - Sales Fact (order line level)
@@ -77,7 +77,7 @@ All data is ingested into the Bronze layer, transformed in the Silver layer, and
 
 ---
 
-## 📊 Outputs
+## Outputs
 
 - Sales performance dashboards  
 - Order lifecycle tracking  
@@ -86,6 +86,6 @@ All data is ingested into the Bronze layer, transformed in the Silver layer, and
 
 ---
 
-## 🚀 Project Goal
+## Project Goal
 
 To demonstrate how to design a modern, scalable data platform aligned with business needs using industry-standard architecture patterns.
